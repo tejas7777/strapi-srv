@@ -1,0 +1,8 @@
+export default ({ env }) => ({
+  host: env('HOST', '0.0.0.0'),
+  port: env.int('PORT', 10000),
+  app: {
+    keys: env.array('APP_KEYS'),
+  },
+  url: env('RENDER_EXTERNAL_URL') || env('URL', 'http://localhost:10000'),
+});
